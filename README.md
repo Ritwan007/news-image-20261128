@@ -1,7 +1,18 @@
-# The World in One Day — Saturday 28 November 2026
+# news-image-20261128
 
-Entry for the make.fun competition `news-image-20261128`: one image summing up
-Saturday 28 November 2026's world news.
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/Ritwan007/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/Ritwan007/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+One image summing up Saturday 28 November 2026's world news: a newspaper front page for the make.fun `news-image-20261128` competition.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+Output: `out/entry.png` — PNG, 1024×1024, under 1 MiB.
 
 ## The image
 
@@ -37,14 +48,10 @@ failure mode of the 26 November entry, whose generated small text garbled.
 `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`) and verifies the
 copy byte-for-byte. Two runs write identical bytes.
 
-## Run it
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-Output: `out/entry.png` — PNG, 1024×1024, under 1 MiB.
-
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7pp9vww4&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
